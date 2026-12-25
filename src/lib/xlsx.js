@@ -157,7 +157,7 @@ ${colsXml}
 <sheetData>${rowsXml}</sheetData>
 ${mergesXml}
 <pageMargins left="0.4" right="0.4" top="0.5" bottom="0.5" header="0.3" footer="0.3"/>
-<pageSetup orientation="landscape" fitToWidth="1" fitToHeight="0"/>
+<pageSetup orientation="portrait" fitToWidth="1" fitToHeight="0"/>
 </worksheet>`;
 }
 

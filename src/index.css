@@ -765,7 +765,7 @@ select:focus, input[type='text']:focus, textarea:focus { outline: none; border-c
     print-color-adjust: exact;
   }
 
-  @page { size: landscape; margin: 8mm; }
+  @page { size: portrait; margin: 8mm; }
 
   .pc-title { display: flex; align-items: baseline; gap: 4mm; margin-bottom: 2.5mm; }
   .pc-title h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 17pt; margin: 0; color: #111; }

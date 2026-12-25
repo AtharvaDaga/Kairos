@@ -6,12 +6,12 @@ import { DAY_NAMES, addDays, fmtClock, weekOfYearLabel, weekRangeLabel } from '.
 // a little under the usable height of both A4 and Letter). The calendar takes
 // whatever is left after the title, the header row and the priority list, so
 // everything lands on one page whenever it reasonably can.
-const PAGE_CONTENT_MM = 186;
+const PAGE_CONTENT_MM = 255;
 const FIXED_MM = 33; // title + day header row + padding + "Priority" heading
 const ITEM_MM = 5.6; // one priority line
 const NOTE_MM = 3.6; // extra line when a priority task has notes
-const MIN_BODY_MM = 92;
-const MAX_BODY_MM = 140;
+const MIN_BODY_MM = 140;
+const MAX_BODY_MM = 200;
 
 // Only visible when printing / saving as PDF (see the @media print rules in
 // index.css). It draws the same week-at-a-glance calendar as the page, using
